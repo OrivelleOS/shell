@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orivelle Shell Preview</title>
+  <link rel="stylesheet" href="../assets/orivelle.css">
+  <link rel="stylesheet" href="shell.css">
+</head>
+<body>
+  <main class="desktop">
+    <div class="aurora aurora-one"></div>
+    <div class="aurora aurora-two"></div>
+
+    <header class="topbar glass-surface">
+      <div class="brand"><span class="brand-mark">◈</span><span>Orivelle</span></div>
+      <nav class="workspaces" aria-label="Workspaces">
+        <button class="workspace active">1</button><button class="workspace">2</button><button class="workspace">3</button>
+      </nav>
+      <div class="status"><span>Tue 10:42</span><button id="calm-toggle" aria-pressed="false">Calm glass</button><span>◔</span><span>▰</span></div>
+    </header>
+
+    <section class="content">
+      <div class="welcome glass-surface">
+        <p class="eyebrow">ORIVELLE DESKTOP</p>
+        <h1>Good evening.</h1>
+        <p class="muted">A quiet surface for the things you are doing now.</p>
+        <div class="actions"><button class="primary">Open launcher</button><button class="secondary">Browse files</button></div>
+      </div>
+      <aside class="now-playing glass-surface">
+        <div class="mini-icon">♫</div><div><p class="eyebrow">NOW PLAYING</p><strong>Still Water</strong><p class="muted">Orivelle Radio</p></div><button class="round">▶</button>
+      </aside>
+    </section>
+
+    <aside class="launcher glass-surface" aria-label="Launcher">
+      <div class="launcher-head"><div><p class="eyebrow">QUICK ACCESS</p><h2>What do you need?</h2></div><kbd>⌘ K</kbd></div>
+      <label class="search"><span>⌕</span><input placeholder="Search apps, files, and settings" autofocus></label>
+      <div class="app-grid"><button><span>▣</span>Files</button><button><span>⌁</span>Terminal</button><button><span>◌</span>Settings</button><button><span>✦</span>Welcome</button></div>
+    </aside>
+
+    <nav class="dock glass-surface" aria-label="Dock">
+      <button class="dock-item selected" title="Launcher">◈</button><span class="dock-divider"></span><button class="dock-item" title="Files">▣</button><button class="dock-item" title="Terminal">⌁</button><button class="dock-item" title="Settings">◌</button><span class="dock-divider"></span><button class="dock-item" title="Workspace overview">▦</button>
+    </nav>
+  </main>
+  <script>document.querySelector('#calm-toggle').addEventListener('click', e => { document.body.classList.toggle('reduced-transparency'); e.currentTarget.setAttribute('aria-pressed', document.body.classList.contains('reduced-transparency')); });</script>
+</body>
+</html>
+
