@@ -4,12 +4,12 @@ pkgrel=1
 pkgdesc='OrivelleOS Liquid Glass shell assets'
 arch=('any')
 license=('GPL3')
-source=('assets/orivelle.css' 'demo/index.html' 'demo/shell.css')
+source=('orivelle.css::assets/orivelle.css' 'index.html::demo/index.html' 'shell.css::demo/shell.css')
 b2sums=('SKIP' 'SKIP' 'SKIP')
 
 package() {
-  install -Dm644 "$srcdir/assets/orivelle.css" "$pkgdir/usr/share/orivelle/shell/orivelle.css"
-  install -Dm644 "$srcdir/demo/index.html" "$pkgdir/usr/share/orivelle/shell/demo/index.html"
-  install -Dm644 "$srcdir/demo/shell.css" "$pkgdir/usr/share/orivelle/shell/demo/shell.css"
+  install -Dm644 "$srcdir/orivelle.css" "$pkgdir/usr/share/orivelle/shell/orivelle.css"
+  install -Dm644 "$srcdir/index.html" "$pkgdir/usr/share/orivelle/shell/demo/index.html"
+  install -Dm644 "$srcdir/shell.css" "$pkgdir/usr/share/orivelle/shell/demo/shell.css"
 }
 
