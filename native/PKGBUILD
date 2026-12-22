@@ -1,0 +1,20 @@
+pkgname=orivelle-shell-native
+pkgver=0.1.0
+pkgrel=1
+pkgdesc='Native OrivelleOS Liquid Glass shell prototype'
+arch=('x86_64')
+license=('GPL3')
+makedepends=('cargo')
+depends=('wayland')
+source=()
+
+build() {
+  cd "$startdir"
+  cargo build --release --manifest-path Cargo.toml --locked
+}
+
+package() {
+  install -Dm755 "$startdir/target/release/orivelle-shell-native" \
+    "$pkgdir/usr/bin/orivelle-shell-native"
+}
+
